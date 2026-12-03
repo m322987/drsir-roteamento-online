@@ -1,0 +1,4 @@
+episode,type,matrix,scale,n_decisions,return,cost,max_util,eps,loss_mean,seconds
+1,pico,IntraTM-2005-03-20-21-30,2.838,65,-1.0374,557.867,1.4803,0.938,,0.1
+2,15min,IntraTM-2005-03-09-17-30,1.743,74,-0.9098,37.5903,0.6726,0.868,,0.2
+3,pico,IntraTM-2005-04-11-07-00,1.056,73,-1.9111,12.9239,0.4495,0.799,,0.3

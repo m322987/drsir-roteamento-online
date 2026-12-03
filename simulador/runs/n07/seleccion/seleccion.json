@@ -1,0 +1,12 @@
+{
+ "chosen": "ventaja (d), ronda 1 | los 5 mejores | decide el 90 % del volumen | 635989 estados de 80000 episodios | red 64 | lr 0.001 | mezcla 1,1,1,1 | ruido 0.3 | escalas 0.8,3.0",
+ "mean": 0.9998928295392074,
+ "deployed_run": "runs/n07/adv_r1_s1",
+ "deployed_seed": 1,
+ "deployed_episode": 2,
+ "runs": [
+  "runs/n07/adv_r1_s0",
+  "runs/n07/adv_r1_s1",
+  "runs/n07/adv_r1_s2"
+ ]
+}

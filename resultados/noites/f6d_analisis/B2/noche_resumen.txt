@@ -1,0 +1,45 @@
+6d, B a 2× (segunda repetición): 21 corridas, 11 horas, 2 sistemas
+
+ATENCIÓN: faltan corridas: DRSIR original 19
+
+== Por hora (uso máximo por sentido: mediana de las rondas | máx. | rondas > 1; retardo en los enlaces de 1,55 Mbit/s: mediana de las fotos, * = congestión; pérdida de iperf3 % y clientes; retardo de la Fig. 4)
+hora 05
+   IPA en línea          uso 0.494 | 0.610 | 0   1,55: 2.4    pérdida 0.0000 (456/456)   retardo 2.02 ms   estabilidad 0
+   DRSIR original        uso 0.852 | 0.890 | 0   1,55: 2.3    pérdida 0.0000 (456/456)   retardo 2.09 ms
+hora 07
+   IPA en línea          uso 0.543 | 0.627 | 0   1,55: 2.4    pérdida 0.0000 (462/462)   retardo 2.08 ms   estabilidad 0
+   DRSIR original        uso 1.148 | 7.079 | 25   1,55: 1357.1*   pérdida 0.4309 (439/462)   retardo 39.17 ms
+hora 08
+   IPA en línea          uso 0.596 | 0.648 | 0   1,55: 2.3    pérdida 0.0000 (459/459)   retardo 2.08 ms   estabilidad 0
+   DRSIR original        uso 0.969 | 4.791 | 7   1,55: 196.3*   pérdida 0.3650 (459/459)   retardo 21.49 ms
+hora 09
+   IPA en línea          uso 0.606 | 0.650 | 0   1,55: 2.4    pérdida 0.0000 (465/465)   retardo 2.13 ms   estabilidad 0
+   DRSIR original        uso 1.112 | 5.755 | 24   1,55: 1377.0*   pérdida 0.3847 (453/465)   retardo 42.63 ms
+hora 10
+   IPA en línea          uso 0.654 | 0.688 | 0   1,55: 2.5    pérdida 0.0000 (460/460)   retardo 2.11 ms   estabilidad 0
+   DRSIR original        uso 1.000 | 5.385 | 12   1,55: 1262.7*   pérdida 0.3298 (451/460)   retardo 32.61 ms
+hora 11
+   IPA en línea          uso 0.682 | 0.724 | 0   1,55: 2.3    pérdida 0.0000 (459/459)   retardo 2.15 ms   estabilidad 0
+   DRSIR original        uso 0.894 | 1.502 | 2   1,55: 3.9    pérdida 0.0166 (435/459)   retardo 13.45 ms
+hora 12
+   IPA en línea          uso 0.805 | 0.897 | 0   1,55: 2.3    pérdida 0.0000 (460/460)   retardo 2.06 ms   estabilidad 0
+   DRSIR original        uso 1.190 | 3.820 | 25   1,55: 1379.3*   pérdida 0.3138 (450/460)   retardo 46.27 ms
+hora 13
+   IPA en línea          uso 0.847 | 0.909 | 0   1,55: 2.5    pérdida 0.0000 (461/461)   retardo 2.13 ms   estabilidad 0
+   DRSIR original        uso 1.229 | 4.012 | 25   1,55: 1372.6*   pérdida 0.3273 (452/461)   retardo 48.74 ms
+hora 15
+   IPA en línea          uso 0.674 | 0.732 | 0   1,55: 2.4    pérdida 0.0000 (456/456)   retardo 2.14 ms   estabilidad 0
+   DRSIR original        uso 0.830 | 1.360 | 4   1,55: 3.7    pérdida 0.0000 (456/456)   retardo 8.10 ms
+hora 17
+   IPA en línea          uso 0.660 | 0.691 | 0   1,55: 2.3    pérdida 0.0000 (452/452)   retardo 2.11 ms   estabilidad 0
+   DRSIR original        uso 0.828 | 0.883 | 0   1,55: 2.4    pérdida 0.0000 (452/452)   retardo 3.41 ms
+hora 19
+   IPA en línea          uso 0.518 | 0.693 | 0   1,55: 2.3    pérdida 0.0000 (449/449)   retardo 2.11 ms   estabilidad 0
+   DRSIR original        (sin corrida)
+
+== Prueba de signo, 11 horas: pasa con 9 o más a favor (P = 0.033). Tolerancias: uso 0.005, retardo 0.05 ms, pérdida 0.001 puntos
+   IPA en línea    frente a DRSIR original        uso máximo 10-1-0 PASA; congestión 6-5-0; pérdida 7-4-0; retardo 10-1-0 PASA
+   (a favor-empate-en contra; PASA = 9 o más horas a favor)
+
+Horas con congestión, de 11: IPA en línea 0; DRSIR original 6 (de 10 que cuentan)
+Estabilidad del sistema propio (DD84, como mucho 5 pares por ciclo desde el tercero): peor caso 0 pares; SÍ

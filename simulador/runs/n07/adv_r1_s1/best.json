@@ -1,0 +1,17 @@
+{
+ "best_episode": 2,
+ "best_score": 0.9998032710656868,
+ "last_score": 1.0000524777002098,
+ "scores": {
+  "1": 1.0004210730362,
+  "2": 0.9998032710656868,
+  "3": 1.0000464529173625,
+  "4": 1.0000382986916554,
+  "5": 1.000087497432129,
+  "6": 1.0000524777002098
+ },
+ "gate_C_seed": true,
+ "best_delta": 1e-05,
+ "score_rule": "DD90: media por tipo y escala de suma de J / suma de J de la regla base",
+ "seconds": 361.2
+}

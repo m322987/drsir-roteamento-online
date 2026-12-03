@@ -1,0 +1,6 @@
+Compuerta C (DD84), 2005-01-09 a 2x, mejor punto de esta semilla (episodio 3, puntaje 1.0128): NO PASA
+(informativa: la que cuenta es la de la configuración elegida, en compare_online.py)
+misma  NO PASA    2 intervalos | costo DQN/voraz en línea (mediana) 1.0123 (≤ 1.01) | con enlace sobre 1 en la DQN y no en la voraz: 0 [] | el camino más corto pasa de 1 en 1; ahí la DQN también: 0 [] | costo DQN/camino más corto (mediana) 0.277 (< 1)
+15min  PASA       1 intervalos | costo DQN/voraz en línea (mediana) 1.0055 (≤ 1.01) | con enlace sobre 1 en la DQN y no en la voraz: 0 [] | el camino más corto pasa de 1 en 1; ahí la DQN también: 0 [] | costo DQN/camino más corto (mediana) 0.067 (< 1)
+A      PASA       4 intervalos | costo DQN/voraz en línea (mediana) 1.0000 (≤ 1.01) | con enlace sobre 1 en la DQN y no en la voraz: 0 [] | el camino más corto pasa de 1 en 0; ahí la DQN también: 0 [] | costo DQN/camino más corto (mediana) 0.709 (< 1)
+pico   NO PASA  (informativo)   4 intervalos | costo DQN/voraz en línea (mediana) 1.0124 (≤ 1.01) | con enlace sobre 1 en la DQN y no en la voraz: 0 [] | el camino más corto pasa de 1 en 3; ahí la DQN también: 1 ['00.1'] | costo DQN/camino más corto (mediana) 0.075 (< 1)

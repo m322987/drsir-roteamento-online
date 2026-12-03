@@ -1,0 +1,396 @@
+diff --git a/SDNapps_proac/DRL_paths_threading.py b/SDNapps_proac/DRL_paths_threading.py
+index dfa3d63..d35dd87 100644
+--- a/SDNapps_proac/DRL_paths_threading.py
++++ b/SDNapps_proac/DRL_paths_threading.py
+@@ -1,27 +1,28 @@
+ 
+ import sys
+-sys.path.insert(0,'/home/controlador/ryu/ryu/app/SDNapps_proac/RoutingGeant/DRL/dRSIR/23nodos')
++import os
++sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'RoutingGeant/DRL/dRSIR/23nodos'))
+ # sys.path.insert(0,'/home/controlador/ryu/ryu/app/SDNapps_proac/RoutingGeant/DRL/dRSIR/32nodos')
+ # sys.path.insert(0,'/home/controlador/ryu/ryu/app/SDNapps_proac/RoutingGeant/DRL/dRSIR/64nodos')
+ # sys.path.insert(0,'/home/controlador/ryu/ryu/app/SDNapps_proac/RoutingGeant/DRL/dRSIR/48nodos')
+ import time
+-import bot
++# import bot  # entorno propio: el módulo bot no está en el repositorio (D3)
+ import json,ast
+ import csv
+ import os
+ import setting
+ import agent
+ import numpy as np
+-# import environment_test_23nodes
++import environment_test_23nodes
+ # import environment_test_32nodes
+-import environment_test_48nodes
++# import environment_test_48nodes
+ # import environment_test_64nodes
+ # import environment_test_100nodes
+ 
+-num_nodes = 48
++num_nodes = 23
+ 
+ def call_bot(msg):
+-        bot.sendMessage(msg)
++        print(msg)  # entorno propio: antes bot.sendMessage(msg) (D3)
+     
+ def append_multiple_lines(file_name, lines_to_append):
+     # Open the file in append & read mode ('a+')
+@@ -45,14 +46,14 @@ def append_multiple_lines(file_name, lines_to_append):
+             file_object.write(line)
+ 
+ def get_paths_base():
+-    file_base = '/home/controlador/ryu/ryu/app/SDNapps_proac/RoutingGeant/DRL/dRSIR/'+str(num_nodes)+'nodos/paths_weight.json'
++    file_base = setting.BASE_DIR + '/RoutingGeant/DRL/dRSIR/'+str(num_nodes)+'nodos/paths_weight.json'
+     with open(file_base,'r') as json_file:
+         paths_dict = json.load(json_file)
+         paths_base = ast.literal_eval(json.dumps(paths_dict))
+         return paths_base
+ 
+ def get_paths_DRL():
+-    file_DRL = '/home/controlador/ryu/ryu/app/SDNapps_proac/drl_paths.json'
++    file_DRL = setting.RUN_DIR + '/drl_paths.json'
+     with open(file_DRL,'r') as json_file:
+         paths_dict = json.load(json_file)
+         paths_DRL = ast.literal_eval(json.dumps(paths_dict))
+@@ -78,7 +79,7 @@ def calc_all_stretch(cont):
+     total_paths = 0
+     switches = [i for i in range(1,num_nodes+1)]
+     a = time.time()
+-    with open('/home/controlador/ryu/ryu/app/SDNapps_proac/stretch/'+str(cont)+'_stretch.csv','w') as csvfile:
++    with open(setting.RUN_DIR + '/stretch/'+str(cont)+'_stretch.csv','w') as csvfile:
+         header = ['src','dst','add_st','mul_st']
+         file = csv.writer(csvfile, delimiter=',',quotechar='|', quoting=csv.QUOTE_MINIMAL)
+         file.writerow(header)
+@@ -97,9 +98,9 @@ def calc_all_stretch(cont):
+ 
+ def get_all_paths(episode_rewards, episode_states_all, episode_duration_all, episodes):
+     t = time.time()
+-    # env = environment_test_23nodes.Environment()
++    env = environment_test_23nodes.Environment()
+     # env = environment_test_32nodes.Environment()
+-    env = environment_test_48nodes.Environment()
++    # env = environment_test_48nodes.Environment()
+     # env = environment_test_64nodes.Environment()
+     state_space_size = env.obs_pm_size
+     action_space_size = env.act_space_size
+@@ -143,7 +144,7 @@ def get_all_paths(episode_rewards, episode_states_all, episode_duration_all, epi
+     # print('\nEpisode rewards',episode_rewards)
+ 
+     #Recover paths corresponding to each action for states
+-    file = '/home/controlador/ryu/ryu/app/SDNapps_proac/RoutingGeant/DRL/dRSIR/'+str(len(env.topo_nodes))+'nodos/k_paths.json'
++    file = setting.BASE_DIR + '/RoutingGeant/DRL/dRSIR/'+str(len(env.topo_nodes))+'nodos/k_paths.json'
+     with open(file,'r') as json_file:
+         k_paths = json.load(json_file)
+         k_paths_dict = ast.literal_eval(json.dumps(k_paths))
+@@ -159,7 +160,7 @@ def get_all_paths(episode_rewards, episode_states_all, episode_duration_all, epi
+                         drl_paths[src][dst].append(path)
+ 
+     #write choosen paths
+-    with open('/home/controlador/ryu/ryu/app/SDNapps_proac/drl_paths.json','w') as json_file:
++    with open(setting.RUN_DIR + '/drl_paths.json','w') as json_file:
+         json.dump(drl_paths, json_file, indent=2)
+     # print('\t Time total: ',time.time()-t)
+     # print("tup: {0} \ndisc: {1} \nbs: {2} \nminexp: {3} \nannr: {4} \nrms: {5} \nrss: {6} \nneu: {7}".format(agente.target_update_freq,agente.discount,agente.batch_size, agente.min_explore,agente.anneal_rate))#,agente.replay_memory_size,agente.replay_start_size))
+@@ -169,8 +170,8 @@ def get_all_paths(episode_rewards, episode_states_all, episode_duration_all, epi
+ def DRL_thread(): #cambiar para que lo llame a drl
+     print('Enter thread')
+     cont = 0
+-    # episodes = 40 #23nodos -- 32nodos
+-    episodes = 50 #48nodos
++    episodes = 40 #23nodos -- 32nodos
++    # episodes = 50 #48nodos
+     # ---------TRAINNING AND RECOVERING OF PATHS----------
+     # For running after deciding 
+ 
+@@ -178,9 +179,9 @@ def DRL_thread(): #cambiar para que lo llame a drl
+     episode_states_all = [[] for _ in range(episodes)]
+     episode_duration_all = [[] for _ in range(episodes)]
+     iteration_times = []
+-    # while cont < 28: #23nodos (250s)
++    while cont < 28: #23nodos (250s)
+     # while cont < 40:  #32nodos (330s)
+-    while cont < 38:  #48nodos (470s)
++    # while cont < 38:  #48nodos (470s)
+     # while cont < 45: #64nodos (620s)
+     
+ 
+@@ -201,7 +202,7 @@ def DRL_thread(): #cambiar para que lo llame a drl
+             time.sleep(0.2)
+         # print(time.time()-a)
+     
+-    file_info_eps = "/home/controlador/ryu/ryu/app/SDNapps_proac/episode_info.txt"
++    file_info_eps = setting.RUN_DIR + "/episode_info.txt"
+     list_of_lines = ["Episodes: "+str(episodes),"Iterations: "+str(cont),"Time iteration: "+str(iteration_times)+"\n",str(episode_rewards)+"\n",str(episode_states_all)+"\n", str(episode_duration_all)+"\n"]
+     append_multiple_lines(file_info_eps, list_of_lines)
+     # print("Episode rewards: ", episode_rewards)
+diff --git a/SDNapps_proac/RoutingGeant/DRL/dRSIR/23nodos/environment_test_23nodes.py b/SDNapps_proac/RoutingGeant/DRL/dRSIR/23nodos/environment_test_23nodes.py
+index 45985d4..fc93643 100644
+--- a/SDNapps_proac/RoutingGeant/DRL/dRSIR/23nodos/environment_test_23nodes.py
++++ b/SDNapps_proac/RoutingGeant/DRL/dRSIR/23nodos/environment_test_23nodes.py
+@@ -74,15 +74,28 @@ class Environment(object):
+         
+         # #Reads metrics paths file 
+         # ini = time.time()
+-        file = '/home/controlador/ryu/ryu/app/SDNapps_proac/paths_metrics.json'
++        # Entorno propio: misma regla que setting.RUN_DIR (DRSIR_RUN_DIR o la carpeta SDNapps_proac)
++        sdnapps_dir = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', '..'))
++        file = os.path.join(os.environ.get('DRSIR_RUN_DIR', sdnapps_dir), 'paths_metrics.json')
+         num_actions = self.act_space_size
+         rewards_dic = {}
+         metrics = ['bwd_paths','delay_paths','loss_paths']
+ 
+ 
+-        with open(file,'r') as json_file:
+-            paths_metrics_dict = json.load(json_file)
+-            paths_metrics_dict = ast.literal_eval(json.dumps(paths_metrics_dict))
++        # Entorno propio (D4): el controlador escribe este archivo sin sincronizar con el agente.
++        # Si se lee a medio escribir, se reintenta como hace simple_monitor.py con drl_paths.json
++        # (espera de 0.35 s), y cada reintento queda registrado en la salida.
++        for intento in range(5):
++            try:
++                with open(file,'r') as json_file:
++                    paths_metrics_dict = json.load(json_file)
++                break
++            except ValueError as e:
++                print('[D4] paths_metrics.json incompleto, reintento {0}: {1}'.format(intento + 1, e))
++                time.sleep(0.35)
++        else:
++            raise RuntimeError('[D4] paths_metrics.json no se pudo leer tras 5 intentos')
++        paths_metrics_dict = ast.literal_eval(json.dumps(paths_metrics_dict))
+ 
+         for i in paths_metrics_dict:
+             rewards_dic.setdefault(i,{})
+diff --git a/SDNapps_proac/manager.py b/SDNapps_proac/manager.py
+index cf8157b..aff6029 100644
+--- a/SDNapps_proac/manager.py
++++ b/SDNapps_proac/manager.py
+@@ -27,6 +27,7 @@ import json, ast
+ import setting
+ import csv
+ import time
++from functools import reduce  # Python 3: reduce ya no es incorporada
+ 
+ class Manager(app_manager.RyuApp):
+ 
+@@ -170,7 +171,7 @@ class Manager(app_manager.RyuApp):
+                 self.net_metrics[link] = [round(self.link_free_bw[link],6), round(self.link_used_bw[link],6), round(self.delay.link_delay[link],6), round(self.link_loss[link],6)]
+                 
+             # print(self.net_info[(1, 7)])
+-            with open('/home/controlador/ryu/ryu/app/SDNapps_proac/net_info.csv','wb') as csvfile:
++            with open(setting.RUN_DIR + '/net_info.csv','w', newline='') as csvfile:
+                 header_names = ['node1','node2','bwd','delay','pkloss']
+                 file = csv.writer(csvfile, delimiter=',',quotechar='|', quoting=csv.QUOTE_MINIMAL)
+                 links_in = []
+@@ -181,8 +182,8 @@ class Manager(app_manager.RyuApp):
+                     if tup not in links_in:
+                         file.writerow([link[0],link[1], values[0],values[1],values[2]])
+ 
+-            file_metrics = '/home/controlador/ryu/ryu/app/SDNapps_proac/Metrics/'+str(self.monitor.count_monitor)+'_net_metrics.csv'
+-            with open(file_metrics,'wb') as csvfile:
++            file_metrics = setting.RUN_DIR + '/Metrics/'+str(self.monitor.count_monitor)+'_net_metrics.csv'
++            with open(file_metrics,'w', newline='') as csvfile:
+                 header_ = ['node1','node2','free_bw','used_bw','delay','pkloss']
+                 file = csv.writer(csvfile, delimiter=',',quotechar='|', quoting=csv.QUOTE_MINIMAL)
+                 links_in = []
+@@ -205,7 +206,7 @@ class Manager(app_manager.RyuApp):
+                 self.net_metrics[link] = [round(self.link_free_bw[link],6), round(self.link_used_bw[link],6), round(self.delay.link_delay[link],6), round(self.link_loss[link],6)]
+         
+             # print(self.net_info[(1, 7)])
+-            with open('/home/controlador/ryu/ryu/app/SDNapps_proac/net_info.csv','wb') as csvfile:
++            with open(setting.RUN_DIR + '/net_info.csv','w', newline='') as csvfile:
+                 header_names = ['node1','node2','bwd','delay','pkloss']
+                 file = csv.writer(csvfile, delimiter=',',quotechar='|', quoting=csv.QUOTE_MINIMAL)
+                 links_in = []
+@@ -216,8 +217,8 @@ class Manager(app_manager.RyuApp):
+                     if tup not in links_in:
+                         file.writerow([link[0],link[1], values[0],values[1],values[2]])
+ 
+-            file_metrics = '/home/controlador/ryu/ryu/app/SDNapps_proac/Metrics/'+str(self.monitor.count_monitor)+'_net_metrics.csv'
+-            with open(file_metrics,'wb') as csvfile:
++            file_metrics = setting.RUN_DIR + '/Metrics/'+str(self.monitor.count_monitor)+'_net_metrics.csv'
++            with open(file_metrics,'w', newline='') as csvfile:
+                 header_ = ['node1','node2','free_bw','used_bw','delay','pkloss']
+                 file = csv.writer(csvfile, delimiter=',',quotechar='|', quoting=csv.QUOTE_MINIMAL)
+                 links_in = []
+@@ -335,7 +336,7 @@ class Manager(app_manager.RyuApp):
+         # print('paths_metrics',self.paths_metrics)
+         print('writing paths_metrics')
+         
+-        with open('/home/controlador/ryu/ryu/app/SDNapps_proac/paths_metrics.json','w') as json_file:
++        with open(setting.RUN_DIR + '/paths_metrics.json','w') as json_file:
+             json.dump(self.paths_metrics, json_file, indent=2) 
+         
+         print('------****metrics k_paths', time.time()-i)
+diff --git a/SDNapps_proac/setting.py b/SDNapps_proac/setting.py
+index 8f5715f..0c891ee 100644
+--- a/SDNapps_proac/setting.py
++++ b/SDNapps_proac/setting.py
+@@ -1,3 +1,11 @@
++import os
++
++# Rutas (entorno propio). BASE_DIR: el código y sus datos fijos (k_paths.json, bw_r.txt, paths_weight.json).
++# RUN_DIR: archivos de cada corrida (paths_metrics.json, drl_paths.json, Metrics/, stretch/...).
++# Si DRSIR_RUN_DIR no está definida, RUN_DIR = BASE_DIR, como en el original.
++BASE_DIR = os.path.dirname(os.path.abspath(__file__))
++RUN_DIR = os.environ.get("DRSIR_RUN_DIR", BASE_DIR)
++
+ DISCOVERY_PERIOD = 5# #5For discovering topology.
+ 
+ MONITOR_PERIOD = 10# #10For monitoring traffic
+diff --git a/SDNapps_proac/simple_awareness.py b/SDNapps_proac/simple_awareness.py
+index 1ef00f3..456925e 100644
+--- a/SDNapps_proac/simple_awareness.py
++++ b/SDNapps_proac/simple_awareness.py
+@@ -101,13 +101,13 @@ class simple_Awareness(app_manager.RyuApp):
+         if ev.state == MAIN_DISPATCHER:
+             # if datapath.id not in self.datapaths:
+             self.logger.debug('Datapath registered: %016x', datapath.id)
+-            print 'Datapath registered:', datapath.id ##
++            print('Datapath registered:', datapath.id)  ##
+                 # self.datapaths[datapath.id] = datapath
+         elif ev.state == DEAD_DISPATCHER:
+             # if datapath.id in self.datapaths:
+             self.logger.debug('Datapath unregistered: %016x', datapath.id)
+-            print 'Datapath unregistered:', datapath.id
+-            print "FUCK"
++            print('Datapath unregistered:', datapath.id)
++            print("FUCK")
+                 # del self.datapaths[datapath.id]
+ 
+     @set_ev_cls(ofp_event.EventOFPSwitchFeatures, CONFIG_DISPATCHER)
+@@ -326,34 +326,34 @@ class simple_Awareness(app_manager.RyuApp):
+             # It means the link_to_port table has changed.
+             
+             _graph = self.graph.copy()
+-            print "\n---------------------Link Port---------------------"
+-            print '%6s' % ('switch'),
++            print("\n---------------------Link Port---------------------")
++            print('%6s' % ('switch'), end=' ')
+             for node in sorted([node for node in _graph.nodes()], key=lambda node: node):
+-                print '%6d' % node,
+-            print
++                print('%6d' % node, end=' ')
++            print()
+             for node1 in sorted([node for node in _graph.nodes()], key=lambda node: node):
+-                print '%6d' % node1,
++                print('%6d' % node1, end=' ')
+                 for node2 in sorted([node for node in _graph.nodes()], key=lambda node: node):
+                     if (node1, node2) in self.link_to_port.keys():
+-                        print '%6s' % str(self.link_to_port[(node1, node2)]),
++                        print('%6s' % str(self.link_to_port[(node1, node2)]), end=' ')
+                     else:
+-                        print '%6s' % '/',
+-                print
+-            print
++                        print('%6s' % '/', end=' ')
++                print()
++            print()
+             
+ 
+             self.pre_link_to_port = self.link_to_port.copy()
+ 
+         if self.pre_access_table != self.access_table:# and setting.TOSHOW:
+             # It means the access_table has changed.
+-            print "\n----------------Access Host-------------------"
+-            print '%10s' % 'switch', '%10s' % 'port', '%22s' % 'Host'
++            print("\n----------------Access Host-------------------")
++            print('%10s' % 'switch', '%10s' % 'port', '%22s' % 'Host')
+             if not self.access_table.keys():
+-                print "    NO found host"
++                print("    NO found host")
+             else:
+                 for sw in sorted(self.access_table.keys()):
+-                    print '%10d' % sw[0], '%10d      ' % sw[1], self.access_table[sw]
+-            print
++                    print('%10d' % sw[0], '%10d      ' % sw[1], self.access_table[sw])
++            print()
+             self.pre_access_table = self.access_table.copy()
+             # print 'list of shortest_paths:\n {0}'.format(self.shortest_paths)
+ 
+diff --git a/SDNapps_proac/simple_delay.py b/SDNapps_proac/simple_delay.py
+index a113e33..ddefd14 100644
+--- a/SDNapps_proac/simple_delay.py
++++ b/SDNapps_proac/simple_delay.py
+@@ -79,7 +79,7 @@ class simple_Delay(app_manager.RyuApp):
+         for datapath in self.datapaths.values():
+             parser = datapath.ofproto_parser
+             echo_req = parser.OFPEchoRequest(datapath,
+-                                             data="%.12f" % time.time())
++                                             data=("%.12f" % time.time()).encode())  # Python 3: el mensaje lleva bytes
+             datapath.send_msg(echo_req)
+             # Important! Don't send echo request together, Because it will
+             # generate a lot of echo reply almost in the same time.
+diff --git a/SDNapps_proac/simple_monitor.py b/SDNapps_proac/simple_monitor.py
+index bfede91..113cf8f 100644
+--- a/SDNapps_proac/simple_monitor.py
++++ b/SDNapps_proac/simple_monitor.py
+@@ -72,13 +72,13 @@ class simple_Monitor(app_manager.RyuApp):
+         if ev.state == MAIN_DISPATCHER:
+             if datapath.id not in self.datapaths:
+                 self.logger.debug('Datapath registered: %016x', datapath.id)
+-                print 'Datapath registered:', datapath.id ##
++                print('Datapath registered:', datapath.id)  ##
+                 self.datapaths[datapath.id] = datapath
+         elif ev.state == DEAD_DISPATCHER:
+             if datapath.id in self.datapaths:
+                 self.logger.debug('Datapath unregistered: %016x', datapath.id)
+-                print 'Datapath unregistered:', datapath.id
+-                print "FUCK"
++                print('Datapath unregistered:', datapath.id)
++                print("FUCK")
+                 del self.datapaths[datapath.id]
+         # print(self.datapaths)    
+     def monitor(self):
+@@ -174,7 +174,7 @@ class simple_Monitor(app_manager.RyuApp):
+         # file = '/home/controlador/ryu/ryu/app/SDNapps_proac/RoutingGeant/DRL/dRSIR/64nodos/k_paths.json'
+         # file = '/home/controlador/ryu/ryu/app/SDNapps_proac/RoutingGeant/DRL/dRSIR/48nodos/k_paths.json'
+         # file = '/home/controlador/ryu/ryu/app/SDNapps_proac/RoutingGeant/DRL/dRSIR/32nodos/k_paths.json'
+-        file = '/home/controlador/ryu/ryu/app/SDNapps_proac/RoutingGeant/DRL/dRSIR/23nodos/k_paths.json'
++        file = setting.BASE_DIR + '/RoutingGeant/DRL/dRSIR/23nodos/k_paths.json'
+         with open(file,'r') as json_file:
+             k_shortest_paths = json.load(json_file)
+             k_shortest_paths = ast.literal_eval(json.dumps(k_shortest_paths))
+@@ -371,7 +371,7 @@ class simple_Monitor(app_manager.RyuApp):
+ 
+         # file = '/home/controlador/ryu/ryu/app/SDNapps_proac/RoutingGeant/DRL/dRSIR/48nodos/fffpaths_weight.json'
+         # file = '/home/controlador/ryu/ryu/app/SDNapps_proac/RoutingGeant/DRL/dRSIR/32nodos/fffpaths_weight.json'
+-        file = '/home/controlador/ryu/ryu/app/SDNapps_proac/drl_paths.json'
++        file = setting.RUN_DIR + '/drl_paths.json'
+         # file = '/home/controlador/ryu/ryu/app/SDNapps_proac/rl_paths.json'
+         # file = '/home/controlador/ryu/ryu/app/SDNapps_proac/rl_paths23.json'
+         # file = '/home/controlador/ryu/ryu/app/SDNapps_proac/drl_paths23.json'
+@@ -693,7 +693,7 @@ class simple_Monitor(app_manager.RyuApp):
+                     
+                     # file = '~/ryu/ryu/app/SDNapps_proac/bw.txt' #original link capacities
+                     
+-                    file_bw = '/home/controlador/ryu/ryu/app/SDNapps_proac/bw_r.txt' #random link capacities
++                    file_bw = setting.BASE_DIR + '/bw_r.txt' #random link capacities
+                     link_to_port = self.awareness.link_to_port
+ 
+                     # print("-------SW , PORT:", dpid, port_no)
+@@ -782,9 +782,9 @@ class simple_Monitor(app_manager.RyuApp):
+                        ofproto.OFPPR_MODIFY: "modified", }
+ 
+         if reason in reason_dict:
+-            print "switch%d: port %s %s" % (dpid, reason_dict[reason], port_no)
++            print("switch%d: port %s %s" % (dpid, reason_dict[reason], port_no))
+         else:
+-            print "switch%d: Illegal port state %s %s" % (dpid, port_no, reason)
++            print("switch%d: Illegal port state %s %s" % (dpid, port_no, reason))
+ 
+     @set_ev_cls(ofp_event.EventOFPPacketIn, MAIN_DISPATCHER)
+     def packet_in_handler(self, ev):
+diff --git a/SDNapps_proac/start_net_info.py b/SDNapps_proac/start_net_info.py
+index 7bea3c3..1d555c9 100644
+--- a/SDNapps_proac/start_net_info.py
++++ b/SDNapps_proac/start_net_info.py
+@@ -4,4 +4,4 @@ df = pd.read_csv(file)
+ df.delay = 0
+ df.pkloss = 0
+ 
+-print df
+\ No newline at end of file
++print(df)
+\ No newline at end of file

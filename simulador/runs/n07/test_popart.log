@@ -1,0 +1,10 @@
+OK   1. con μ = 0 y σ = 1, igual que sin PopArt (diferencia máxima 0.0e+00)
+OK   2. POP conserva la salida de las dos redes (afterstate: errores 1.3e-07, 1.6e-07, 1.2e-07; μ 447.85 σ 91.15; primer lote True, paso 1/2 True, paso β True; direct: errores 1.2e-07, 1.6e-07, 1.1e-07; μ 447.85 σ 91.15; primer lote True, paso 1/2 True, paso β True)
+OK   3. learn() con PopArt y recompensas × 1000 (930 transiciones; 400 pasos; μ -4795.1, σ 49856.3; pérdida media de los últimos 50 0.007)
+OK   4. sin PopArt, la pérdida de la 0.5 (learn() 0.11795550; a mano 0.11795550)
+OK   5. NumpyScorer con μ y σ de PopArt (200 observaciones; error relativo 1.9e-07; acciones distintas fuera de empate 0; μ -4795.13 σ 49856.28)
+OK   6. snapshot / restore (después de aprender, la Q cambió 1.23e+04; después de restaurar, diferencia 0.0e+00)
+OK   7. save / load (diferencia 0.0e+00; sin PopArt se rechaza: True)
+OK   8. observación 2 con 5 candidatos (97 decisiones; 60 pasos de aprendizaje; error relativo de Q 3.0e-08; misma acción: True)
+
+PyTorch 2.11.0+cu128; 8 de 8 pruebas OK

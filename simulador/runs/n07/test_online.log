@@ -1,0 +1,24 @@
+OK   1. lo medido = lo verdadero reproduce AssignEnv (5488 pasos; diferencia máxima de recompensa 0.0e+00)
+OK   2. costo verdadero y medido frente a un evaluador independiente (verdadero 10.8430 / 10.8430; medido 11.3323 / 11.3323)
+OK   3. carga de fondo: pares solo verdaderos, por el camino más corto (9 pares de fondo; 446 decididos; cargas verdaderas iguales enlace a enlace: True)
+OK   4. recompensa total = -(costo verdadero - costo de fondo) - castigo × saltos de más (-10.952550 frente a -10.952550)
+OK   5. consecutive_pairs reproduce T53 (entrenamiento 10570, validación 95)
+OK   6. NumpyScorer frente a un cálculo independiente (error relativo máximo 2.7e-07)
+OK   7. pares de tipo A (hosts medidos 8, que llegan 8, se apagan 3, se prenden 3; medianas de 60 pares)
+OK   8. camino por capacidad = fase 2 (96 intervalos; mediana 1.0329, mín 1.0090, máx 1.2341; con enlace sobre 1 solo en el de capacidad: 0)
+OK   9. red en cero = voraz en línea (2078 pasos, 0 acciones distintas)
+OK   10. lo no medido por el camino por capacidad (9 pares de fondo; cargas iguales: True; costo 10.8430 / 10.8430; retorno -10.952544 / -10.952544)
+OK   11. el agente decide solo las demandas grandes (90 % del volumen) (misma: decide 97 de 465, mismas rutas y costo True; 15min: decide 78 de 446, mismas rutas y costo True; A: decide 36 de 133, mismas rutas y costo True)
+OK   12. recompensas normalizadas (misma: Z 26.9517, error del retorno 1.3e-16; 15min: Z 11.4423, error del retorno 3.2e-16; A: Z 2.3963, error del retorno 2.0e-16; voraz normalizada distinta en 0 de 211 pasos)
+OK   13. pares pico (465 pares con demanda; 46 crecen, factores entre 2.00 y 4.00)
+OK   14. base rápida = voraz sobre la observación completa (3018 pasos, 0 diferencias)
+OK   15. observación 2 con los 5 mejores: la fila 0 es la voraz (misma igual, misma 90 % igual, 15min igual, 15min 90 % igual, A igual, A 90 % igual, pico igual, pico 90 % igual; filas 0 distintas de la voraz: 0; rasgos finitos y con la forma esperada: True)
+OK   16. historia: edad y tendencia (807 pares medidos en 6 muestras; edades distintas: 0; con tendencia 0 por estar activos en las dos ventanas: 202)
+OK   17. clone (original intacto: True; mismas acciones, mismo resultado: True)
+OK   18. pair_A con historia y demora (mismo par: True; ventanas de historia: 2; con 2 s cambia lo que llega: True)
+OK   19. mirada hacia adelante (26 puntos; diferencia máxima 2.3e-08)
+     tiempo de un episodio misma: 465 decisiones, 0.07 s
+     tiempo de un episodio 15min: 446 decisiones, 0.07 s
+     tiempo de un episodio A    : 66 decisiones, 0.01 s
+
+19 de 19 pruebas OK

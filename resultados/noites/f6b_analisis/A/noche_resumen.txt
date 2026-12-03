@@ -1,0 +1,57 @@
+6b, A a 1×: 32 corridas, 16 horas, 2 sistemas
+
+== Por hora (uso máximo por sentido: mediana de las rondas | máx. | rondas > 1; retardo en los enlaces de 1,55 Mbit/s: mediana de las fotos, * = congestión; pérdida de iperf3 % y clientes; retardo de la Fig. 4)
+hora 00
+   IPA en línea          uso 0.153 | 0.302 | 0   1,55: 1.9    pérdida 0.0000 (432/432)   retardo 1.74 ms
+   DRSIR original        uso 0.149 | 0.299 | 0   1,55: 2.3    pérdida 0.0000 (432/432)   retardo 1.71 ms
+hora 01
+   IPA en línea          uso 0.133 | 0.285 | 0   1,55: 1.8    pérdida 0.0000 (441/441)   retardo 1.77 ms
+   DRSIR original        uso 0.137 | 0.281 | 0   1,55: 1.8    pérdida 0.0000 (441/441)   retardo 1.70 ms
+hora 03
+   IPA en línea          uso 0.163 | 0.266 | 0   1,55: 1.8    pérdida 0.0000 (443/443)   retardo 1.74 ms
+   DRSIR original        uso 0.161 | 0.262 | 0   1,55: 1.8    pérdida 0.0000 (443/443)   retardo 1.73 ms
+hora 05
+   IPA en línea          uso 0.182 | 0.284 | 0   1,55: 1.8    pérdida 0.0000 (456/456)   retardo 1.71 ms
+   DRSIR original        uso 0.197 | 0.280 | 0   1,55: 1.8    pérdida 0.0000 (456/456)   retardo 1.72 ms
+hora 07
+   IPA en línea          uso 0.230 | 0.316 | 0   1,55: 1.8    pérdida 0.0000 (462/462)   retardo 1.79 ms
+   DRSIR original        uso 0.256 | 0.374 | 0   1,55: 1.9    pérdida 0.0004 (462/462)   retardo 1.74 ms
+hora 08
+   IPA en línea          uso 0.182 | 0.320 | 0   1,55: 1.8    pérdida 0.0000 (459/459)   retardo 1.73 ms
+   DRSIR original        uso 0.265 | 0.381 | 0   1,55: 1.8    pérdida 0.0000 (459/459)   retardo 1.72 ms
+hora 09
+   IPA en línea          uso 0.223 | 0.319 | 0   1,55: 1.8    pérdida 0.0000 (465/465)   retardo 1.70 ms
+   DRSIR original        uso 0.289 | 0.399 | 0   1,55: 1.8    pérdida 0.0000 (465/465)   retardo 1.73 ms
+hora 10
+   IPA en línea          uso 0.268 | 0.332 | 0   1,55: 1.8    pérdida 0.0000 (460/460)   retardo 1.78 ms
+   DRSIR original        uso 0.282 | 0.329 | 0   1,55: 1.9    pérdida 0.0000 (460/460)   retardo 1.76 ms
+hora 11
+   IPA en línea          uso 0.275 | 0.342 | 0   1,55: 1.8    pérdida 0.0000 (459/459)   retardo 1.73 ms
+   DRSIR original        uso 0.279 | 0.467 | 0   1,55: 2.2    pérdida 0.0000 (459/459)   retardo 1.69 ms
+hora 12
+   IPA en línea          uso 0.306 | 0.411 | 0   1,55: 1.7    pérdida 0.0000 (460/460)   retardo 1.71 ms
+   DRSIR original        uso 0.337 | 1.376 | 1   1,55: 1.7    pérdida 0.0000 (460/460)   retardo 5.66 ms
+hora 13
+   IPA en línea          uso 0.305 | 0.444 | 0   1,55: 1.8    pérdida 0.0000 (461/461)   retardo 1.75 ms
+   DRSIR original        uso 0.326 | 0.486 | 0   1,55: 1.8    pérdida 0.0000 (461/461)   retardo 1.73 ms
+hora 15
+   IPA en línea          uso 0.263 | 0.320 | 0   1,55: 1.7    pérdida 0.0000 (456/456)   retardo 1.90 ms
+   DRSIR original        uso 0.255 | 0.338 | 0   1,55: 1.7    pérdida 0.0000 (456/456)   retardo 1.79 ms
+hora 17
+   IPA en línea          uso 0.258 | 0.330 | 0   1,55: 1.8    pérdida 0.0000 (452/452)   retardo 1.82 ms
+   DRSIR original        uso 0.252 | 0.347 | 0   1,55: 1.8    pérdida 0.0000 (452/452)   retardo 1.72 ms
+hora 19
+   IPA en línea          uso 0.209 | 0.339 | 0   1,55: 1.9    pérdida 0.0000 (449/449)   retardo 1.82 ms
+   DRSIR original        uso 0.191 | 0.351 | 0   1,55: 1.8    pérdida 0.0000 (449/449)   retardo 1.72 ms
+hora 21
+   IPA en línea          uso 0.197 | 0.309 | 0   1,55: 1.7    pérdida 0.0000 (453/453)   retardo 1.68 ms
+   DRSIR original        uso 0.175 | 0.390 | 0   1,55: 1.8    pérdida 0.0000 (453/453)   retardo 1.81 ms
+hora 23
+   IPA en línea          uso 0.159 | 0.303 | 0   1,55: 1.8    pérdida 0.0000 (448/448)   retardo 1.80 ms
+   DRSIR original        uso 0.164 | 0.300 | 0   1,55: 1.9    pérdida 0.0000 (448/448)   retardo 1.72 ms
+
+== Prueba de signo, 16 horas: pasa con 12 o más a favor (P = 0.038). Tolerancias: uso 0.005, retardo 0.05 ms, pérdida 0.001 puntos
+   IPA en línea    frente a DRSIR original        uso máximo 8-4-4; congestión 0-16-0; pérdida 0-16-0; retardo 2-9-5
+   (a favor-empate-en contra; PASA = 12 o más horas a favor)
+
+Horas con congestión, de 16: IPA en línea 0; DRSIR original 0

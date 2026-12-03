@@ -1,0 +1,86 @@
+6e, A a 3,5× (la regla de A, DD105): 36 corridas, 12 horas, 3 sistemas
+Regla de A (DD105): rondas de 20 a 135 s; uso máximo ponderado por el tiempo en vigor de cada enrutamiento (la convención de DD100, al lado); congestión con las fotos de la misma ventana.
+
+Repetidas o sin corrida sana:
+   DRSIR original 12: 1 intento(s); ninguno sano, la hora cuenta como empate
+
+== Por hora (uso máximo por sentido: mediana de las rondas | máx. | rondas > 1; retardo en los enlaces de 1,55 Mbit/s: mediana de las fotos, * = congestión; pérdida de iperf3 % y clientes; retardo de la Fig. 4)
+hora 05
+   IPA en línea          uso 0.664 | 0.990 | 0   1,55: 1.8    pérdida 0.0000 (456/456)   retardo 1.80 ms
+   voraz en línea        uso 0.644 | 0.982 | 0   1,55: 1.7    pérdida 0.0000 (456/456)   retardo 1.84 ms
+   DRSIR original        uso 0.738 | 1.029 | 1   1,55: 1.8    pérdida 0.0000 (456/456)   retardo 1.79 ms
+hora 07
+   IPA en línea          uso 0.804 | 1.102 | 2   1,55: 1.8    pérdida 0.3807 (462/462)   retardo 2.46 ms
+   voraz en línea        uso 0.794 | 1.118 | 2   1,55: 1.8    pérdida 0.3823 (461/462)   retardo 2.47 ms
+   DRSIR original        uso 0.951 | 1.506 | 4   1,55: 2.0    pérdida 0.5764 (454/462)   retardo 5.55 ms
+hora 08
+   IPA en línea          uso 0.819 | 1.187 | 2   1,55: 1.7    pérdida 0.5905 (459/459)   retardo 2.40 ms
+   voraz en línea        uso 0.823 | 1.182 | 2   1,55: 1.8    pérdida 0.5920 (458/459)   retardo 2.45 ms
+   DRSIR original        uso 0.968 | 1.389 | 5   1,55: 1.8    pérdida 0.7984 (458/459)   retardo 5.51 ms
+hora 09
+   IPA en línea          uso 0.822 | 1.213 | 2   1,55: 1.7    pérdida 0.6296 (465/465)   retardo 2.51 ms
+   voraz en línea        uso 0.814 | 1.206 | 2   1,55: 1.8    pérdida 0.6136 (462/465)   retardo 2.46 ms
+   DRSIR original        uso 1.050 | 1.127 | 6   1,55: 1.8    pérdida 0.8126 (464/465)   retardo 5.45 ms
+hora 10
+   IPA en línea          uso 0.953 | 1.161 | 5   1,55: 1.8    pérdida 0.3979 (458/460)   retardo 3.82 ms
+   voraz en línea        uso 0.956 | 1.161 | 4   1,55: 2.1    pérdida 0.4105 (459/460)   retardo 3.86 ms
+   DRSIR original        uso 1.137 | 1.510 | 9   1,55: 266.9*   pérdida 1.2735 (450/460)   retardo 15.66 ms
+hora 11
+   IPA en línea          uso 0.978 | 1.225 | 5   1,55: 1.7    pérdida 0.4378 (456/459)   retardo 8.55 ms
+   voraz en línea        uso 0.982 | 1.233 | 5   1,55: 2.3    pérdida 0.4505 (457/459)   retardo 5.54 ms
+   DRSIR original        uso 0.885 | 1.406 | 4   1,55: 256.0*   pérdida 1.0967 (457/459)   retardo 11.45 ms
+hora 12
+   IPA en línea          uso 1.128 | 1.401 | 7   1,55: 327.8*   pérdida 0.5699 (459/460)   retardo 15.73 ms
+   voraz en línea        uso 1.104 | 1.410 | 7   1,55: 334.3*   pérdida 0.5733 (459/460)   retardo 15.84 ms
+   DRSIR original        uso 1.247 | 1.618 | 10   1,55: 359.9*   pérdida 0.2016 (448/460)   retardo 21.66 ms   NO CUENTA (FALLA: CPU=11.6)
+hora 13
+   IPA en línea          uso 1.115 | 1.550 | 7   1,55: 77.5*   pérdida 0.5846 (460/461)   retardo 13.13 ms
+   voraz en línea        uso 1.114 | 1.489 | 7   1,55: 88.6*   pérdida 0.5833 (459/461)   retardo 12.25 ms
+   DRSIR original        uso 1.171 | 1.700 | 8   1,55: 55.6*   pérdida 0.5652 (450/461)   retardo 14.02 ms
+hora 15
+   IPA en línea          uso 0.951 | 1.115 | 5   1,55: 2.0    pérdida 0.3763 (456/456)   retardo 4.99 ms
+   voraz en línea        uso 0.948 | 1.117 | 5   1,55: 2.3    pérdida 0.3767 (455/456)   retardo 4.87 ms
+   DRSIR original        uso 1.029 | 1.179 | 6   1,55: 95.9*   pérdida 0.6781 (453/456)   retardo 10.30 ms
+hora 17
+   IPA en línea          uso 1.001 | 1.151 | 6   1,55: 2.0    pérdida 0.3906 (452/452)   retardo 6.82 ms
+   voraz en línea        uso 1.005 | 1.146 | 6   1,55: 2.4    pérdida 0.3926 (451/452)   retardo 6.68 ms
+   DRSIR original        uso 1.074 | 1.247 | 7   1,55: 175.0*   pérdida 2.5640 (452/452)   retardo 11.01 ms
+hora 19
+   IPA en línea          uso 0.724 | 1.160 | 2   1,55: 1.7    pérdida 0.5548 (448/449)   retardo 2.36 ms
+   voraz en línea        uso 0.710 | 1.190 | 2   1,55: 1.7    pérdida 0.5540 (446/449)   retardo 2.46 ms
+   DRSIR original        uso 0.868 | 1.172 | 3   1,55: 1.7    pérdida 1.2577 (449/449)   retardo 2.62 ms
+hora 21
+   IPA en línea          uso 0.726 | 1.077 | 1   1,55: 1.6    pérdida 0.1889 (453/453)   retardo 2.05 ms
+   voraz en línea        uso 0.725 | 1.086 | 1   1,55: 1.8    pérdida 0.1903 (453/453)   retardo 1.95 ms
+   DRSIR original        uso 0.831 | 1.072 | 2   1,55: 1.7    pérdida 0.5805 (453/453)   retardo 2.52 ms
+
+== Prueba de signo, 12 horas: pasa con 10 o más a favor (P = 0.019). Tolerancias: uso 0.005, retardo 0.05 ms, pérdida 0.001 puntos
+   IPA en línea    frente a DRSIR original        uso máximo 10-1-1 PASA; congestión 4-8-0; pérdida 9-2-1; retardo 10-2-0 PASA
+   voraz en línea  frente a DRSIR original        uso máximo 10-1-1 PASA; congestión 4-8-0; pérdida 9-2-1; retardo 10-1-1 PASA
+   (a favor-empate-en contra; PASA = 10 o más horas a favor)
+
+Horas con congestión, de 12: IPA en línea 2; voraz en línea 2; DRSIR original 5 (de 11 que cuentan)
+
+== Secundaria: el uso máximo con la convención de DD100 (caminos en vigor al empezar la ronda), misma ventana
+   hora 05: IPA en línea 0.683; voraz en línea 0.688; DRSIR original 0.738
+   hora 07: IPA en línea 0.835; voraz en línea 0.836; DRSIR original 0.951
+   hora 08: IPA en línea 0.841; voraz en línea 0.841; DRSIR original 0.968
+   hora 09: IPA en línea 0.928; voraz en línea 0.922; DRSIR original 1.055
+   hora 10: IPA en línea 1.014; voraz en línea 1.014; DRSIR original 1.073
+   hora 11: IPA en línea 1.075; voraz en línea 1.090; DRSIR original 1.185
+   hora 12: IPA en línea 1.131; voraz en línea 1.127; DRSIR original 1.247
+   hora 13: IPA en línea 1.141; voraz en línea 1.140; DRSIR original 1.171
+   hora 15: IPA en línea 0.952; voraz en línea 0.948; DRSIR original 1.029
+   hora 17: IPA en línea 1.028; voraz en línea 1.023; DRSIR original 1.074
+   hora 19: IPA en línea 0.878; voraz en línea 0.898; DRSIR original 0.868
+   hora 21: IPA en línea 0.764; voraz en línea 0.763; DRSIR original 0.760
+   IPA en línea    frente a DRSIR original        uso máximo (convención) 9-2-1
+   voraz en línea  frente a DRSIR original        uso máximo (convención) 9-2-1
+
+== La IPA en línea frente a la voraz en línea (mismas medidas y tolerancias)
+   uso máximo 0-7-5; congestión 0-12-0; pérdida 7-3-2; retardo 3-3-6; uso máximo (convención) 2-9-1
+   diferencia de uso máximo: mediana 0.0043, máxima 0.0246
+
+== Ancla (camino más corto en B a 1×, a las 09; ventana de B)
+   2026-12-01_0128_f6ea_sp_B1_r1_09: uso 0.552; 1,55 2.35 ms; retardo 2.096 ms; pérdida 0.0000
+   referencias: 6b 0,551 y 0,552, retardo 2,045 y 2,109 ms; 6d 0,553 y 0,554, retardo 2,036 y 2,046 ms

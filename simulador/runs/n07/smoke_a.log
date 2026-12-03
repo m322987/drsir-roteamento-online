@@ -1,0 +1,16 @@
+--obs-version 2 y --topk usan el costo normalizado: se activa --reward-norm
+entrenamiento: 10580 matrices y 10570 pares de 15 min (sin 2005-01-02 ni 2005-01-09); mezcla misma/15min/A/pico = 1,1,1,1
+validación (2005-01-09): misma 2, 15min 1, A 4, pico 4; escalas 1,2,2.5,3; ~83 decisiones del agente por episodio -> epsilon llega a 0,05 en 1000 pasos
+lo no medido por el camino por capacidad (DD88); el agente decide las demandas grandes hasta el 90 % del volumen; recompensas normalizadas por la J de la base
+observación 2 (9 + 10 rasgos); candidatos: los 5 mejores de la base; demora de los pares A: 2 s
+PyTorch 2.11.0+cu128, dispositivo cpu; Q afterstate; castigo 0.01; lr 0.001; gamma 0.99; semilla 0
+referencias de validación en 7 s
+episodio 3 (3 s): validación ΣJ DQN/ΣJ base 1.0128 (mejor 1.0128, ep. 3) | costo DQN/base (mediana): misma x1 1.002; misma x2 1.012; misma x2.5 1.018; misma x3 1.017; 15min x1 0.999; 15min x2 1.005; 15min x2.5 1.001; 15min x3 1.001; A x1 1.000; A x2 1.000; A x2.5 1.000; A x3 1.000; pico x1 1.001; pico x2 1.012; pico x2.5 1.009; pico x3 1.014
+paridad PyTorch / NumPy (model_best.npz): 675 observaciones; error relativo máximo de Q 6.0e-08; acciones distintas 0 (fuera de empate numérico 0) -> OK
+Compuerta C (DD84), 2005-01-09 a 2x, mejor punto de esta semilla (episodio 3, puntaje 1.0128): NO PASA
+(informativa: la que cuenta es la de la configuración elegida, en compare_online.py)
+misma  NO PASA    2 intervalos | costo DQN/voraz en línea (mediana) 1.0123 (≤ 1.01) | con enlace sobre 1 en la DQN y no en la voraz: 0 [] | el camino más corto pasa de 1 en 1; ahí la DQN también: 0 [] | costo DQN/camino más corto (mediana) 0.277 (< 1)
+15min  PASA       1 intervalos | costo DQN/voraz en línea (mediana) 1.0055 (≤ 1.01) | con enlace sobre 1 en la DQN y no en la voraz: 0 [] | el camino más corto pasa de 1 en 1; ahí la DQN también: 0 [] | costo DQN/camino más corto (mediana) 0.067 (< 1)
+A      PASA       4 intervalos | costo DQN/voraz en línea (mediana) 1.0000 (≤ 1.01) | con enlace sobre 1 en la DQN y no en la voraz: 0 [] | el camino más corto pasa de 1 en 0; ahí la DQN también: 0 [] | costo DQN/camino más corto (mediana) 0.709 (< 1)
+pico   NO PASA  (informativo)   4 intervalos | costo DQN/voraz en línea (mediana) 1.0124 (≤ 1.01) | con enlace sobre 1 en la DQN y no en la voraz: 0 [] | el camino más corto pasa de 1 en 3; ahí la DQN también: 1 ['00.1'] | costo DQN/camino más corto (mediana) 0.075 (< 1)
+listo: runs/n07/smoke_a (mejor punto según la validación: episodio 3, puntaje 1.0128; 7 s)

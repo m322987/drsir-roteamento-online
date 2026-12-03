@@ -1,0 +1,32 @@
+datos: 635922 estados de 80000 episodios (runs/n07/data_r2); política de completar: runs/n07/adv_r1_s1/model_best.npz
+  época 1: pérdida de entrenamiento 0.864492, de validación 0.541201
+  época 2: pérdida de entrenamiento 0.810655, de validación 0.518030
+  época 3: pérdida de entrenamiento 0.791099, de validación 0.504158
+  época 4: pérdida de entrenamiento 0.779566, de validación 0.501076
+  época 5: pérdida de entrenamiento 0.774233, de validación 0.491339
+  época 6: pérdida de entrenamiento 0.767584, de validación 0.492097
+  época 7: pérdida de entrenamiento 0.764185, de validación 0.482376
+  época 8: pérdida de entrenamiento 0.759883, de validación 0.481750
+  época 9: pérdida de entrenamiento 0.757388, de validación 0.482355
+  época 10: pérdida de entrenamiento 0.754414, de validación 0.486718
+  época 11: pérdida de entrenamiento 0.751886, de validación 0.476536
+  época 12: pérdida de entrenamiento 0.749245, de validación 0.481505
+  época 13: pérdida de entrenamiento 0.745749, de validación 0.477177
+  época 14: pérdida de entrenamiento 0.744453, de validación 0.482752
+  época 15: pérdida de entrenamiento 0.741804, de validación 0.478970
+  época 16: pérdida de entrenamiento 0.740707, de validación 0.484026
+  época 17: pérdida de entrenamiento 0.740953, de validación 0.478904
+entrenamiento: mejor época 11 de 17 (28 s)
+δ = 0 (punto 1): validación ΣJ/ΣJ base 1.0000 | costo/base (mediana): misma x1 1.0000; misma x2 1.0000; misma x2.5 1.0000; misma x3 1.0000; 15min x1 1.0000; 15min x2 1.0000; 15min x2.5 1.0000; 15min x3 1.0000; A x1 1.0000; A x2 1.0000; A x2.5 1.0000; A x3 1.0000; pico x1 1.0000; pico x2 1.0000; pico x2.5 1.0000; pico x3 1.0000 (155 s)
+δ = 1e-05 (punto 2): validación ΣJ/ΣJ base 1.0000 | costo/base (mediana): misma x1 1.0000; misma x2 1.0000; misma x2.5 1.0000; misma x3 1.0000; 15min x1 1.0000; 15min x2 1.0000; 15min x2.5 1.0000; 15min x3 1.0000; A x1 1.0000; A x2 1.0000; A x2.5 1.0000; A x3 1.0000; pico x1 1.0000; pico x2 1.0000; pico x2.5 1.0000; pico x3 1.0000 (185 s)
+δ = 3e-05 (punto 3): validación ΣJ/ΣJ base 1.0000 | costo/base (mediana): misma x1 1.0000; misma x2 1.0000; misma x2.5 1.0000; misma x3 1.0000; 15min x1 1.0000; 15min x2 1.0000; 15min x2.5 1.0000; 15min x3 1.0000; A x1 1.0000; A x2 1.0000; A x2.5 1.0000; A x3 1.0000; pico x1 1.0000; pico x2 1.0000; pico x2.5 1.0000; pico x3 1.0000 (216 s)
+δ = 0.0001 (punto 4): validación ΣJ/ΣJ base 1.0000 | costo/base (mediana): misma x1 1.0000; misma x2 1.0000; misma x2.5 1.0000; misma x3 1.0000; 15min x1 1.0000; 15min x2 1.0000; 15min x2.5 1.0000; 15min x3 1.0000; A x1 1.0000; A x2 1.0000; A x2.5 1.0000; A x3 1.0000; pico x1 1.0000; pico x2 1.0000; pico x2.5 1.0000; pico x3 1.0000 (246 s)
+δ = 0.0003 (punto 5): validación ΣJ/ΣJ base 1.0000 | costo/base (mediana): misma x1 1.0000; misma x2 1.0000; misma x2.5 1.0000; misma x3 1.0000; 15min x1 1.0000; 15min x2 1.0000; 15min x2.5 1.0000; 15min x3 1.0000; A x1 1.0000; A x2 1.0000; A x2.5 1.0000; A x3 1.0000; pico x1 1.0000; pico x2 1.0000; pico x2.5 1.0000; pico x3 1.0000 (276 s)
+δ = 0.001 (punto 6): validación ΣJ/ΣJ base 1.0000 | costo/base (mediana): misma x1 1.0000; misma x2 1.0000; misma x2.5 1.0000; misma x3 1.0000; 15min x1 1.0000; 15min x2 1.0000; 15min x2.5 1.0000; 15min x3 1.0000; A x1 1.0000; A x2 1.0000; A x2.5 1.0000; A x3 1.0000; pico x1 1.0000; pico x2 1.0000; pico x2.5 1.0000; pico x3 1.0000 (306 s)
+Compuerta C (DD84), 2005-01-09 a 2x, mejor δ de esta semilla (0.001, punto 6, puntaje 1.0000): PASA
+(informativa: la que cuenta es la de la configuración elegida, en compare_online.py)
+misma  PASA      24 intervalos | costo DQN/voraz en línea (mediana) 1.0000 (≤ 1.01) | con enlace sobre 1 en la DQN y no en la voraz: 0 [] | el camino más corto pasa de 1 en 5; ahí la DQN también: 0 [] | costo DQN/camino más corto (mediana) 0.740 (< 1)
+15min  PASA      23 intervalos | costo DQN/voraz en línea (mediana) 1.0000 (≤ 1.01) | con enlace sobre 1 en la DQN y no en la voraz: 0 [] | el camino más corto pasa de 1 en 5; ahí la DQN también: 0 [] | costo DQN/camino más corto (mediana) 0.770 (< 1)
+A      PASA      48 intervalos | costo DQN/voraz en línea (mediana) 1.0000 (≤ 1.01) | con enlace sobre 1 en la DQN y no en la voraz: 0 [] | el camino más corto pasa de 1 en 0; ahí la DQN también: 0 [] | costo DQN/camino más corto (mediana) 0.898 (< 1)
+pico   NO PASA  (informativo)  48 intervalos | costo DQN/voraz en línea (mediana) 1.0000 (≤ 1.01) | con enlace sobre 1 en la DQN y no en la voraz: 0 [] | el camino más corto pasa de 1 en 22; ahí la DQN también: 12 ['00.1', '02.0', '03.0', '04.1', '05.1'] | costo DQN/camino más corto (mediana) 0.616 (< 1)
+listo: runs/n07/adv_r2_s0 (mejor δ 0.001, puntaje 1.0000; 306 s)

@@ -1,0 +1,8 @@
+OK   1. gradiente frente a diferencias finitas (error relativo máximo 3.0e-08)
+OK   2. entrenamiento con datos sintéticos (pérdida de validación 0.02429 -> 0.00046; mejor época 40)
+OK   3. red en cero = voraz en línea (misma igual, 15min igual, A igual, pico igual)
+OK   4. etiquetas frente a una evaluación con step() (145 candidatos; diferencia máxima 2.2e-16 de Z; fila 0 en exactamente 0: True)
+OK   5. generador determinista (misma semilla, mismos datos: True; otra semilla, otros: True; 9 estados; filas 0 en 0: True)
+OK   6. AdvScorer: fila 0 en 0 y δ enorme (97 decisiones; ganancia de la fila 0: 0; acciones: [0])
+
+6 de 6 pruebas OK

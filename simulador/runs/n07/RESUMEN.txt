@@ -1,0 +1,37 @@
+[00:07:09] flowsim 9077758 flowsim 0.7.1: mirada hacia adelante en la observación 2, 80 000 episodios para (d) y ensayo general del guion (T70); numpy 2.4.6 | torch 2.11.0+cu128 | cuda True
+[00:07:09] perfil de energía: balanced (las campañas usan balanced); procesos para generar: 14
+[00:07:09] tamaños: 80000 episodios de datos por ronda de (d), 3000 episodios de (a)/(b)/(c), 150 épocas de (d)
+[00:07:10] 1. pruebas
+[00:07:47]    19 de 19 pruebas OK; 6 de 6 pruebas OK; PyTorch 2.11.0+cu128; 8 de 8 pruebas OK
+[00:07:47] 2. prueba mínima de (a) con la observación 2
+[00:08:03]    paridad PyTorch / NumPy (model_best.npz): 675 observaciones; error relativo máximo de Q 6.0e-08; acciones distintas 0 (fuera de empate numérico 0) -
+[00:08:03] 3. datos de (d), ronda 1: 80000 episodios
+   635989 estados etiquetados de 80000 episodios en 11951 s (5 candidatos cada uno)
+   tipo   estados  con mejora  ventaja máx. (mediana, p99)  ventaja media de las filas 1..K
+   misma   159252        2.1 %  -9.65e-04, 1.44e-04                  -6.27e-03
+   15min   160349        2.9 %  -9.67e-04, 3.55e-04                  -8.31e-03
+   A       156864        5.3 %  -5.68e-03, 6.45e-03                  -6.44e-02
+   pico    159524        4.2 %  -1.02e-03, 2.33e-03                  -9.52e-03
+[03:27:14] 4. (d) ronda 1, 3 semillas (CPU), en paralelo con (a), (b) y (c), 3 semillas cada una (GPU)
+[03:49:25]    (a) lista: s0 1.0832; s1 1.1071; s2 1.0934; 
+[04:09:37]    (b) lista: s0 1.0586; s1 1.0697; s2 1.0831; 
+[04:32:33]    (c) lista: s0 1.0658; s1 1.0759; s2 1.0776; 
+[04:32:33]    (d) ronda 1: s0 0.9999 (δ 0.001, compuerta pasa); s1 0.9998 (δ 1e-05, compuerta pasa); s2 1.0000 (δ 0.001, compuerta pasa); 
+[04:32:33] 5. segunda vuelta de (d): media de la ronda 1 0.99989 < 1 y la semilla 1 pasa la compuerta; se completa con su política
+   635922 estados etiquetados de 80000 episodios en 13958 s (5 candidatos cada uno)
+   tipo   estados  con mejora  ventaja máx. (mediana, p99)  ventaja media de las filas 1..K
+   misma   160588        2.2 %  -9.85e-04, 1.61e-04                  -6.29e-03
+   15min   162351        2.9 %  -9.63e-04, 3.54e-04                  -7.81e-03
+   A       154224        5.4 %  -5.82e-03, 6.74e-03                  -5.99e-02
+   pico    158759        4.4 %  -1.02e-03, 2.87e-03                  -9.54e-03
+[08:31:09]    (d) ronda 2: s0 1.0000 (δ 0.001); s1 1.0000 (δ 0.001); s2 1.0000 (δ 0.001); 
+[08:31:09] 6. selección (DD70/DD90) y compuerta C, sin la prueba
+     1.0731 [1.0658, 1.0776] (3 semillas)  Q afterstate + PopArt | observación 2, los 5 mejores | recompensa normalizada | decide el 90 % del volumen | beta 0.0003 | castigo 0.01 | lr 0.001 | gamma 0.99 | 3000 ep. | mezcla 1,1,1,1 | ruido 0.3
+     1.0946 [1.0832, 1.1071] (3 semillas)  Q afterstate | observación 2, los 5 mejores | recompensa normalizada | decide el 90 % del volumen | castigo 0.01 | lr 0.001 | gamma 0.99 | 3000 ep. | mezcla 1,1,1,1 | ruido 0.3 | escalas 0.8,3.0 | ep
+     1.0705 [1.0586, 1.0831] (3 semillas)  Q direct | observación 2, los 5 mejores | recompensa normalizada | decide el 90 % del volumen | castigo 0.01 | lr 0.001 | gamma 0.99 | 3000 ep. | mezcla 1,1,1,1 | ruido 0.3 | escalas 0.8,3.0 | eps 0.
+     0.9999 [0.9998, 1.0000] (3 semillas)  ventaja (d), ronda 1 | los 5 mejores | decide el 90 % del volumen | 635989 estados de 80000 episodios | red 64 | lr 0.001 | mezcla 1,1,1,1 | ruido 0.3 | escalas 0.8,3.0
+     1.0000 [1.0000, 1.0000] (3 semillas)  ventaja (d), ronda 2 | los 5 mejores | decide el 90 % del volumen | 635922 estados de 80000 episodios | red 64 | lr 0.001 | mezcla 1,1,1,1 | ruido 0.3 | escalas 0.8,3.0
+   ELEGIDA: ventaja (d), ronda 1 | los 5 mejores | decide el 90 % del volumen | 635989 estados de 80000 episodios | red 64 | lr 0.001 | mezcla 1,1,1,1 | ruido 0.3 | escalas 0.8,3.0 (media 0.9999)
+   MODELO PARA EL CONTROLADOR: semilla 1, episodio 2 (0.9998): runs/n07/adv_r1_s1/model_ep2.npz
+   COMPUERTA C DEL MODELO ELEGIDO: PASA
+[08:33:36] listo. Pega o adjunta runs/n07/RESUMEN.txt y runs/n07/seleccion/seleccion.txt

@@ -1,0 +1,40 @@
+Noche de carga alta: 6 corridas, 3 horas, 2 sistemas
+
+ATENCIÓN: faltan corridas: camino más corto 11, camino más corto 17, camino más corto 21, DRSIR original 11, DRSIR original 17, DRSIR original 21, DRSIR con ajustes 11, DRSIR con ajustes 17, DRSIR con ajustes 21, camino por capacidad 11, camino por capacidad 17, camino por capacidad 21
+
+== Por hora (uso máximo por sentido: mediana de las rondas | máx. | rondas > 1; retardo en los enlaces de 1,55 Mbit/s: mediana de las fotos, * = congestión; pérdida de iperf3 % y clientes; retardo de la Fig. 4)
+hora 11
+   IPA en línea          uso 0.683 | 0.723 | 0   1,55: 2.2    pérdida 0.0000 (459/459)   retardo 2.05 ms   estabilidad 0
+   voraz en línea        uso 0.680 | 0.728 | 0   1,55: 2.4    pérdida 0.0000 (459/459)   retardo 2.10 ms   estabilidad 0
+   camino por capacidad  (sin corrida)
+   camino más corto      (sin corrida)
+   DRSIR original        (sin corrida)
+   DRSIR con ajustes     (sin corrida)
+hora 17
+   IPA en línea          uso 0.661 | 0.698 | 0   1,55: 2.4    pérdida 0.0000 (452/452)   retardo 1.99 ms   estabilidad 0
+   voraz en línea        uso 0.661 | 0.701 | 0   1,55: 2.1    pérdida 0.0000 (452/452)   retardo 1.93 ms   estabilidad 0
+   camino por capacidad  (sin corrida)
+   camino más corto      (sin corrida)
+   DRSIR original        (sin corrida)
+   DRSIR con ajustes     (sin corrida)
+hora 21
+   IPA en línea          uso 0.482 | 0.615 | 0   1,55: 2.3    pérdida 0.0000 (453/453)   retardo 2.08 ms   estabilidad 0
+   voraz en línea        uso 0.477 | 0.636 | 0   1,55: 2.3    pérdida 0.0000 (453/453)   retardo 2.15 ms   estabilidad 0
+   camino por capacidad  (sin corrida)
+   camino más corto      (sin corrida)
+   DRSIR original        (sin corrida)
+   DRSIR con ajustes     (sin corrida)
+
+== Prueba de signo: con 3 horas no puede pasar (hacen falta al menos 5)
+   IPA en línea    frente a DRSIR original        uso máximo 0-3-0; congestión 0-3-0; pérdida 0-3-0; retardo 0-3-0
+   IPA en línea    frente a DRSIR con ajustes     uso máximo 0-3-0; congestión 0-3-0; pérdida 0-3-0; retardo 0-3-0
+   IPA en línea    frente a camino más corto      uso máximo 0-3-0; congestión 0-3-0; pérdida 0-3-0; retardo 0-3-0
+   IPA en línea    frente a camino por capacidad  uso máximo 0-3-0; congestión 0-3-0; pérdida 0-3-0; retardo 0-3-0
+   voraz en línea  frente a DRSIR original        uso máximo 0-3-0; congestión 0-3-0; pérdida 0-3-0; retardo 0-3-0
+   voraz en línea  frente a DRSIR con ajustes     uso máximo 0-3-0; congestión 0-3-0; pérdida 0-3-0; retardo 0-3-0
+   voraz en línea  frente a camino más corto      uso máximo 0-3-0; congestión 0-3-0; pérdida 0-3-0; retardo 0-3-0
+   voraz en línea  frente a camino por capacidad  uso máximo 0-3-0; congestión 0-3-0; pérdida 0-3-0; retardo 0-3-0
+   (a favor-empate-en contra; PASA = 4 o más horas a favor)
+
+Horas con congestión, de 3: IPA en línea 0; voraz en línea 0; camino por capacidad 0 (de 0 que cuentan); camino más corto 0 (de 0 que cuentan); DRSIR original 0 (de 0 que cuentan); DRSIR con ajustes 0 (de 0 que cuentan)
+Estabilidad del sistema propio (DD84, como mucho 5 pares por ciclo desde el tercero): peor caso 0 pares; SÍ

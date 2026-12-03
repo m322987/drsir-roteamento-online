@@ -1,0 +1,109 @@
+Noche de carga alta: 72 corridas, 12 horas, 6 sistemas
+
+Repetidas o sin corrida sana:
+   camino por capacidad 17: 1 intento(s); ninguno sano, la hora cuenta como empate
+
+== Por hora (uso máximo por sentido: mediana de las rondas | máx. | rondas > 1; retardo en los enlaces de 1,55 Mbit/s: mediana de las fotos, * = congestión; pérdida de iperf3 % y clientes; retardo de la Fig. 4)
+hora 05
+   IPA en línea          uso 0.496 | 0.610 | 0   1,55: 2.2    pérdida 0.0000 (456/456)   retardo 2.08 ms   estabilidad 0
+   voraz en línea        uso 0.495 | 0.632 | 0   1,55: 2.2    pérdida 0.0000 (456/456)   retardo 2.06 ms   estabilidad 0
+   camino por capacidad  uso 0.611 | 0.642 | 0   1,55: 2.3    pérdida 0.0000 (456/456)   retardo 2.15 ms
+   camino más corto      uso 0.850 | 0.889 | 0   1,55: 2.4    pérdida 0.0000 (456/456)   retardo 2.06 ms
+   DRSIR original        uso 0.851 | 2.788 | 1   1,55: 3.5    pérdida 0.0444 (456/456)   retardo 5.83 ms
+   DRSIR con ajustes     uso 0.853 | 1.185 | 3   1,55: 3.3    pérdida 0.0000 (456/456)   retardo 5.23 ms
+hora 07
+   IPA en línea          uso 0.543 | 0.645 | 0   1,55: 2.4    pérdida 0.0000 (462/462)   retardo 2.11 ms   estabilidad 0
+   voraz en línea        uso 0.542 | 0.623 | 0   1,55: 2.4    pérdida 0.0000 (462/462)   retardo 2.12 ms   estabilidad 0
+   camino por capacidad  uso 0.626 | 0.657 | 0   1,55: 2.3    pérdida 0.0000 (462/462)   retardo 2.10 ms
+   camino más corto      uso 1.138 | 1.164 | 25   1,55: 1360.3*   pérdida 0.0003 (452/462)   retardo 34.97 ms
+   DRSIR original        uso 1.143 | 3.566 | 25   1,55: 1363.8*   pérdida 0.2703 (434/462)   retardo 41.10 ms
+   DRSIR con ajustes     uso 1.145 | 8.654 | 24   1,55: 1143.0*   pérdida 1.1319 (458/462)   retardo 31.65 ms
+hora 08
+   IPA en línea          uso 0.599 | 0.631 | 0   1,55: 2.3    pérdida 0.0000 (459/459)   retardo 2.08 ms   estabilidad 0
+   voraz en línea        uso 0.598 | 0.651 | 0   1,55: 2.3    pérdida 0.0000 (459/459)   retardo 2.09 ms   estabilidad 0
+   camino por capacidad  uso 0.627 | 0.659 | 0   1,55: 2.4    pérdida 0.0000 (458/459)   retardo 2.10 ms
+   camino más corto      uso 0.968 | 1.009 | 2   1,55: 3.4    pérdida 0.0000 (459/459)   retardo 2.14 ms
+   DRSIR original        uso 0.972 | 3.624 | 8   1,55: 1279.7*   pérdida 0.1212 (459/459)   retardo 39.23 ms
+   DRSIR con ajustes     uso 1.071 | 7.007 | 15   1,55: 1297.5*   pérdida 1.2464 (444/459)   retardo 48.46 ms
+hora 09
+   IPA en línea          uso 0.607 | 0.657 | 0   1,55: 2.3    pérdida 0.0000 (465/465)   retardo 2.01 ms   estabilidad 0
+   voraz en línea        uso 0.605 | 0.657 | 0   1,55: 2.3    pérdida 0.0000 (465/465)   retardo 1.92 ms   estabilidad 0
+   camino por capacidad  uso 0.632 | 0.667 | 0   1,55: 2.4    pérdida 0.0000 (465/465)   retardo 2.09 ms
+   camino más corto      uso 1.106 | 1.113 | 25   1,55: 1377.6*   pérdida 0.0001 (454/465)   retardo 35.52 ms
+   DRSIR original        uso 1.114 | 12.451 | 23   1,55: 1367.1*   pérdida 1.1354 (448/465)   retardo 47.14 ms
+   DRSIR con ajustes     uso 1.114 | 4.005 | 24   1,55: 1355.3*   pérdida 0.3935 (458/465)   retardo 40.52 ms
+hora 10
+   IPA en línea          uso 0.659 | 0.687 | 0   1,55: 2.3    pérdida 0.0000 (460/460)   retardo 2.06 ms   estabilidad 0
+   voraz en línea        uso 0.657 | 0.689 | 0   1,55: 2.3    pérdida 0.0000 (460/460)   retardo 2.07 ms   estabilidad 0
+   camino por capacidad  uso 0.665 | 0.699 | 0   1,55: 2.4    pérdida 0.0000 (460/460)   retardo 2.10 ms
+   camino más corto      uso 0.996 | 1.039 | 5   1,55: 5.4*   pérdida 0.0000 (460/460)   retardo 2.24 ms
+   DRSIR original        uso 1.010 | 4.592 | 16   1,55: 1317.9*   pérdida 0.6863 (452/460)   retardo 40.56 ms
+   DRSIR con ajustes     uso 1.017 | 11.021 | 18   1,55: 1693.7*   pérdida 1.6926 (450/460)   retardo 59.11 ms
+hora 11
+   IPA en línea          uso 0.679 | 0.723 | 0   1,55: 2.4    pérdida 0.0000 (459/459)   retardo 2.12 ms   estabilidad 60
+   voraz en línea        uso 0.679 | 0.723 | 0   1,55: 2.3    pérdida 0.0000 (459/459)   retardo 2.07 ms   estabilidad 57
+   camino por capacidad  uso 0.698 | 0.733 | 0   1,55: 2.3    pérdida 0.0000 (459/459)   retardo 2.23 ms
+   camino más corto      uso 0.894 | 0.929 | 0   1,55: 2.4    pérdida 0.0000 (459/459)   retardo 2.19 ms
+   DRSIR original        uso 0.893 | 1.500 | 1   1,55: 3.0    pérdida 0.0000 (459/459)   retardo 7.03 ms
+   DRSIR con ajustes     uso 1.109 | 3.782 | 13   1,55: 1093.9*   pérdida 0.8783 (451/459)   retardo 37.08 ms
+hora 12
+   IPA en línea          uso 0.804 | 0.862 | 0   1,55: 2.4    pérdida 0.0000 (460/460)   retardo 2.12 ms   estabilidad 0
+   voraz en línea        uso 0.809 | 0.863 | 0   1,55: 2.5    pérdida 0.0000 (460/460)   retardo 2.11 ms   estabilidad 0
+   camino por capacidad  uso 0.861 | 0.905 | 0   1,55: 2.4    pérdida 0.0000 (460/460)   retardo 2.13 ms
+   camino más corto      uso 1.184 | 1.192 | 25   1,55: 1379.6*   pérdida 0.0044 (450/460)   retardo 35.24 ms
+   DRSIR original        uso 1.192 | 3.783 | 23   1,55: 1313.9*   pérdida 0.2605 (451/460)   retardo 40.07 ms
+   DRSIR con ajustes     uso 1.215 | 7.304 | 24   1,55: 1323.8*   pérdida 0.9751 (430/460)   retardo 44.47 ms
+hora 13
+   IPA en línea          uso 0.846 | 0.902 | 0   1,55: 2.3    pérdida 0.0000 (461/461)   retardo 2.08 ms   estabilidad 0
+   voraz en línea        uso 0.850 | 0.939 | 0   1,55: 2.3    pérdida 0.0000 (461/461)   retardo 2.06 ms   estabilidad 0
+   camino por capacidad  uso 0.910 | 0.956 | 0   1,55: 2.4    pérdida 0.0000 (460/461)   retardo 2.19 ms
+   camino más corto      uso 1.220 | 1.254 | 25   1,55: 1376.8*   pérdida 0.0149 (452/461)   retardo 35.80 ms
+   DRSIR original        uso 1.225 | 4.611 | 25   1,55: 1339.5*   pérdida 0.6213 (439/461)   retardo 51.85 ms
+   DRSIR con ajustes     uso 1.261 | 8.462 | 25   1,55: 1353.8*   pérdida 1.1231 (445/461)   retardo 50.68 ms
+hora 15
+   IPA en línea          uso 0.675 | 0.709 | 0   1,55: 2.2    pérdida 0.0000 (456/456)   retardo 2.10 ms   estabilidad 0
+   voraz en línea        uso 0.673 | 0.712 | 0   1,55: 2.4    pérdida 0.0000 (456/456)   retardo 2.12 ms   estabilidad 0
+   camino por capacidad  uso 0.725 | 0.764 | 0   1,55: 2.3    pérdida 0.0000 (456/456)   retardo 2.08 ms
+   camino más corto      uso 0.826 | 0.833 | 0   1,55: 2.4    pérdida 0.0000 (456/456)   retardo 2.16 ms
+   DRSIR original        uso 0.827 | 0.984 | 0   1,55: 2.4    pérdida 0.0000 (456/456)   retardo 2.78 ms
+   DRSIR con ajustes     uso 0.874 | 5.171 | 6   1,55: 1106.9*   pérdida 0.7616 (454/456)   retardo 30.51 ms
+hora 17
+   IPA en línea          uso 0.661 | 0.697 | 0   1,55: 2.2    pérdida 0.0000 (452/452)   retardo 2.13 ms   estabilidad 0
+   voraz en línea        uso 0.661 | 0.696 | 0   1,55: 2.3    pérdida 0.0000 (452/452)   retardo 2.13 ms   estabilidad 0
+   camino por capacidad  uso 0.661 | 0.701 | 0   1,55: 2.1    pérdida 0.0000 (452/452)   retardo 2.00 ms   NO CUENTA (FALLA: CPU=40.1)
+   camino más corto      uso 0.825 | 0.856 | 0   1,55: 2.4    pérdida 0.0000 (452/452)   retardo 2.09 ms
+   DRSIR original        uso 0.828 | 1.310 | 2   1,55: 2.5    pérdida 0.0000 (452/452)   retardo 4.14 ms
+   DRSIR con ajustes     uso 0.831 | 2.546 | 7   1,55: 970.7*   pérdida 0.0801 (451/452)   retardo 29.33 ms
+hora 19
+   IPA en línea          uso 0.519 | 0.700 | 0   1,55: 2.3    pérdida 0.0000 (449/449)   retardo 2.02 ms   estabilidad 0
+   voraz en línea        uso 0.518 | 0.699 | 0   1,55: 2.2    pérdida 0.0000 (449/449)   retardo 2.05 ms   estabilidad 0
+   camino por capacidad  uso 0.671 | 0.709 | 0   1,55: 2.3    pérdida 0.0000 (449/449)   retardo 2.12 ms
+   camino más corto      uso 0.678 | 0.706 | 0   1,55: 2.2    pérdida 0.0000 (449/449)   retardo 2.02 ms
+   DRSIR original        uso 0.681 | 0.938 | 0   1,55: 2.4    pérdida 0.0000 (449/449)   retardo 2.07 ms
+   DRSIR con ajustes     uso 0.685 | 7.834 | 7   1,55: 3.9    pérdida 0.8475 (444/449)   retardo 22.71 ms
+hora 21
+   IPA en línea          uso 0.610 | 0.641 | 0   1,55: 2.2    pérdida 0.0000 (453/453)   retardo 2.07 ms   estabilidad 0
+   voraz en línea        uso 0.610 | 0.643 | 0   1,55: 2.2    pérdida 0.0000 (453/453)   retardo 2.02 ms   estabilidad 0
+   camino por capacidad  uso 0.612 | 0.645 | 0   1,55: 2.3    pérdida 0.0000 (453/453)   retardo 2.09 ms
+   camino más corto      uso 0.620 | 0.641 | 0   1,55: 2.3    pérdida 0.0000 (453/453)   retardo 2.03 ms
+   DRSIR original        uso 0.621 | 0.633 | 0   1,55: 2.3    pérdida 0.0000 (453/453)   retardo 2.02 ms
+   DRSIR con ajustes     uso 0.623 | 8.274 | 3   1,55: 2.3    pérdida 0.3780 (451/453)   retardo 11.24 ms
+
+== Prueba de signo, 12 horas: pasa con 10 o más a favor (P = 0.019). Tolerancias: uso 0.005, retardo 0.05 ms, pérdida 0.001 puntos
+   IPA en línea    frente a DRSIR original        uso máximo 12-0-0 PASA; congestión 6-6-0; pérdida 7-5-0; retardo 10-1-1 PASA
+   IPA en línea    frente a DRSIR con ajustes     uso máximo 12-0-0 PASA; congestión 9-3-0; pérdida 11-1-0 PASA; retardo 12-0-0 PASA
+   IPA en línea    frente a camino más corto      uso máximo 12-0-0 PASA; congestión 5-7-0; pérdida 2-10-0; retardo 8-4-0
+   IPA en línea    frente a camino por capacidad  uso máximo 10-2-0 PASA; congestión 0-12-0; pérdida 0-12-0; retardo 5-7-0
+   voraz en línea  frente a DRSIR original        uso máximo 12-0-0 PASA; congestión 6-6-0; pérdida 7-5-0; retardo 10-2-0 PASA
+   voraz en línea  frente a DRSIR con ajustes     uso máximo 12-0-0 PASA; congestión 9-3-0; pérdida 11-1-0 PASA; retardo 12-0-0 PASA
+   voraz en línea  frente a camino más corto      uso máximo 12-0-0 PASA; congestión 5-7-0; pérdida 2-10-0; retardo 7-5-0
+   voraz en línea  frente a camino por capacidad  uso máximo 10-2-0 PASA; congestión 0-12-0; pérdida 0-12-0; retardo 6-6-0
+   (a favor-empate-en contra; PASA = 10 o más horas a favor)
+
+Horas con congestión, de 12: IPA en línea 0; voraz en línea 0; camino por capacidad 0 (de 11 que cuentan); camino más corto 5; DRSIR original 6; DRSIR con ajustes 9
+Estabilidad del sistema propio (DD84, como mucho 5 pares por ciclo desde el tercero): peor caso 60 pares; NO
+
+== Anclas (la misma corrida al empezar y al terminar la noche; deriva del equipo)
+   2026-11-26_1931_f6a_sp_B2_r1_21: uso 0.621; 1,55 2.42 ms; retardo 2.087 ms; pérdida 0.0000
+   2026-11-27_0440_f6a_sp_B2_r2_21: uso 0.621; 1,55 2.32 ms; retardo 2.042 ms; pérdida 0.0000
+   deriva del retardo de la Fig. 4: -0.046 ms

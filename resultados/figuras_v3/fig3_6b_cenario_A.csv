@@ -1,0 +1,97 @@
+sistema,estatistica,hora,utilizacao_max
+DRSIR original,mediana,00,0.1494
+DRSIR original,mediana,01,0.1373
+DRSIR original,mediana,03,0.1613
+DRSIR original,mediana,05,0.1967
+DRSIR original,mediana,07,0.2565
+DRSIR original,mediana,08,0.2654
+DRSIR original,mediana,09,0.2889
+DRSIR original,mediana,10,0.2816
+DRSIR original,mediana,11,0.2795
+DRSIR original,mediana,12,0.3366
+DRSIR original,mediana,13,0.3256
+DRSIR original,mediana,15,0.2554
+DRSIR original,mediana,17,0.2521
+DRSIR original,mediana,19,0.1907
+DRSIR original,mediana,21,0.1746
+DRSIR original,mediana,23,0.1644
+IPA em linha,mediana,00,0.1530
+IPA em linha,mediana,01,0.1334
+IPA em linha,mediana,03,0.1634
+IPA em linha,mediana,05,0.1822
+IPA em linha,mediana,07,0.2301
+IPA em linha,mediana,08,0.1824
+IPA em linha,mediana,09,0.2228
+IPA em linha,mediana,10,0.2685
+IPA em linha,mediana,11,0.2747
+IPA em linha,mediana,12,0.3063
+IPA em linha,mediana,13,0.3049
+IPA em linha,mediana,15,0.2634
+IPA em linha,mediana,17,0.2582
+IPA em linha,mediana,19,0.2089
+IPA em linha,mediana,21,0.1966
+IPA em linha,mediana,23,0.1589
+DRSIR original,media_poshoc,00,0.1333
+DRSIR original,media_poshoc,01,0.1268
+DRSIR original,media_poshoc,03,0.1342
+DRSIR original,media_poshoc,05,0.1649
+DRSIR original,media_poshoc,07,0.2081
+DRSIR original,media_poshoc,08,0.2111
+DRSIR original,media_poshoc,09,0.2203
+DRSIR original,media_poshoc,10,0.2152
+DRSIR original,media_poshoc,11,0.2331
+DRSIR original,media_poshoc,12,0.3538
+DRSIR original,media_poshoc,13,0.2684
+DRSIR original,media_poshoc,15,0.2035
+DRSIR original,media_poshoc,17,0.2106
+DRSIR original,media_poshoc,19,0.1786
+DRSIR original,media_poshoc,21,0.1723
+DRSIR original,media_poshoc,23,0.1480
+IPA em linha,media_poshoc,00,0.1256
+IPA em linha,media_poshoc,01,0.1205
+IPA em linha,media_poshoc,03,0.1313
+IPA em linha,media_poshoc,05,0.1534
+IPA em linha,media_poshoc,07,0.1767
+IPA em linha,media_poshoc,08,0.1698
+IPA em linha,media_poshoc,09,0.1860
+IPA em linha,media_poshoc,10,0.2020
+IPA em linha,media_poshoc,11,0.2108
+IPA em linha,media_poshoc,12,0.2375
+IPA em linha,media_poshoc,13,0.2400
+IPA em linha,media_poshoc,15,0.1977
+IPA em linha,media_poshoc,17,0.2031
+IPA em linha,media_poshoc,19,0.1765
+IPA em linha,media_poshoc,21,0.1573
+IPA em linha,media_poshoc,23,0.1322
+DRSIR original,pico,00,0.2995
+DRSIR original,pico,01,0.2811
+DRSIR original,pico,03,0.2620
+DRSIR original,pico,05,0.2799
+DRSIR original,pico,07,0.3738
+DRSIR original,pico,08,0.3805
+DRSIR original,pico,09,0.3994
+DRSIR original,pico,10,0.3292
+DRSIR original,pico,11,0.4671
+DRSIR original,pico,12,1.3763
+DRSIR original,pico,13,0.4860
+DRSIR original,pico,15,0.3376
+DRSIR original,pico,17,0.3474
+DRSIR original,pico,19,0.3510
+DRSIR original,pico,21,0.3895
+DRSIR original,pico,23,0.2998
+IPA em linha,pico,00,0.3024
+IPA em linha,pico,01,0.2854
+IPA em linha,pico,03,0.2661
+IPA em linha,pico,05,0.2835
+IPA em linha,pico,07,0.3157
+IPA em linha,pico,08,0.3202
+IPA em linha,pico,09,0.3192
+IPA em linha,pico,10,0.3319
+IPA em linha,pico,11,0.3422
+IPA em linha,pico,12,0.4113
+IPA em linha,pico,13,0.4439
+IPA em linha,pico,15,0.3201
+IPA em linha,pico,17,0.3299
+IPA em linha,pico,19,0.3390
+IPA em linha,pico,21,0.3094
+IPA em linha,pico,23,0.3035
